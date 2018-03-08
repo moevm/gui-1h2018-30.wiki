@@ -31,4 +31,4 @@
 
 Архитектура приложения основана на MVC модели
 
-![MVC model](https://camo.githubusercontent.com/f9257c108b25b7084ddb7d4eebc2db6528cc8137/687474703a2f2f61616c6d697261792e6769746875622e696f2f67726966666f6e2d7061747465726e732f696d616765732f6d76632e706e67)
+![MVC model](https://upload.wikimedia.org/wikipedia/commons/f/fd/MVC-Process.png)
