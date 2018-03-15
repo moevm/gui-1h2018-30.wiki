@@ -32,3 +32,17 @@
 Архитектура приложения основана на MVC модели
 
 ![MVC model](https://upload.wikimedia.org/wikipedia/commons/f/fd/MVC-Process.png)
+
+Источник: https://upload.wikimedia.org/wikipedia/commons/f/fd/MVC-Process.png
+
+**Model**:
+
+Считывание данных пользователя
+
+**View**:
+
+Отображение графических компонентов
+
+**Controller**:
+
+Обработка ввода данных пользователя
